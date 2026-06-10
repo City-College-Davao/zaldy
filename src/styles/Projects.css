@@ -1,0 +1,409 @@
+.projects {
+  padding: 90px 6% 110px;
+  background-color: #030d0a;
+  color: #e9f5e7;
+  position: relative;
+  overflow: hidden;
+}
+
+.projects::before,
+.projects::after {
+  content: "";
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  height: 1px;
+  background: rgba(0, 255, 136, 0.16);
+}
+
+.projects::before {
+  top: 12px;
+  transform: rotate(-1deg);
+}
+
+.projects::after {
+  bottom: 16px;
+  transform: rotate(-1deg);
+}
+
+.projects-header {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.projects-header h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.projects-header h2 span {
+  color: rgba(160, 220, 175, 0.6);
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.projects-header h2 b {
+  color: #f5f8ef;
+  font-size: 42px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.projects-header h2 b::after {
+  content: "";
+  display: block;
+  height: 1px;
+  background: #00ff88;
+  margin-top: 10px;
+}
+
+.projects-header p {
+  color: rgba(160, 220, 175, 0.58);
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-bottom: 72px;
+}
+
+.project-card {
+  min-height: 455px;
+  border: 1px solid rgba(0, 255, 136, 0.18);
+  background:
+    linear-gradient(180deg, rgba(8, 18, 22, 0.96), rgba(3, 13, 10, 0.96));
+  padding: 34px;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: #00ff88;
+}
+
+.project-card.development {
+  border-color: rgba(0, 255, 136, 0.75);
+  box-shadow: inset 5px 0 0 #00ff88;
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 44px;
+}
+
+.folder-icon {
+  width: 84px;
+  height: 66px;
+  border: 1px solid rgba(0, 255, 136, 0.35);
+  background: rgba(0, 255, 136, 0.05);
+  border-radius: 3px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  color: #00ff88;
+  font-size: 22px;
+  box-shadow: 0 0 18px rgba(0, 255, 136, 0.12);
+}
+
+.folder-icon::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  left: 0;
+  width: 38px;
+  height: 16px;
+  border-radius: 5px 5px 0 0;
+  background: currentColor;
+  opacity: 0.8;
+}
+
+.design .folder-icon {
+  color: #f0b400;
+}
+
+.research .folder-icon {
+  color: #00d8ff;
+}
+
+.development .folder-icon {
+  color: #00ff88;
+}
+
+.project-type {
+  border: 1px solid currentColor;
+  color: #00ff88;
+  padding: 8px 16px;
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+}
+
+.design .project-type {
+  color: #f0b400;
+}
+
+.research .project-type {
+  color: #00d8ff;
+}
+
+.development .project-type {
+  color: #00ff88;
+}
+
+.project-card h3 {
+  color: #edf6e7;
+  text-align: center;
+  font-family: "Courier New", monospace;
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+.project-card p {
+  color: rgba(160, 220, 175, 0.55);
+  text-align: center;
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  line-height: 1.75;
+  margin-bottom: 24px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  justify-content: center;
+  margin-bottom: 26px;
+}
+
+.project-tags span {
+  color: rgba(160, 220, 175, 0.62);
+  border-top: 1px solid rgba(0, 255, 136, 0.15);
+  border-bottom: 1px solid rgba(0, 255, 136, 0.15);
+  padding: 8px 16px;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.development .project-tags span {
+  color: #00ff88;
+  border-color: rgba(0, 255, 136, 0.45);
+  background: rgba(0, 255, 136, 0.06);
+}
+
+.project-meta {
+  display: flex;
+  gap: 22px;
+  color: rgba(160, 220, 175, 0.55);
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.open-btn {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: rgba(160, 220, 175, 0.45);
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  font-weight: 800;
+  font-style: italic;
+  cursor: pointer;
+}
+
+.development .open-btn {
+  color: #00ff88;
+}
+
+.workflow-box {
+  border: 1px solid rgba(0, 255, 136, 0.18);
+  background:
+    linear-gradient(180deg, rgba(8, 18, 22, 0.82), rgba(3, 13, 10, 0.9));
+  padding: 62px 54px 55px;
+  position: relative;
+}
+
+.workflow-label {
+  position: absolute;
+  top: -10px;
+  left: 35px;
+  background: #030d0a;
+  color: rgba(160, 220, 175, 0.55);
+  padding: 0 12px;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.workflow-box h3 {
+  color: rgba(160, 220, 175, 0.58);
+  text-align: center;
+  font-family: "Courier New", monospace;
+  font-size: 17px;
+  letter-spacing: 4px;
+  margin-bottom: 60px;
+}
+
+.workflow-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.workflow-step {
+  text-align: center;
+  position: relative;
+}
+
+.connector {
+  position: absolute;
+  top: 47px;
+  left: 58%;
+  width: 84%;
+  height: 1px;
+  background: rgba(0, 255, 136, 0.45);
+}
+
+.workflow-orb {
+  width: 105px;
+  height: 105px;
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 255, 136, 0.26);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 42px;
+  box-shadow:
+    inset 0 0 25px rgba(0, 255, 136, 0.08),
+    0 0 28px rgba(0, 255, 136, 0.14);
+}
+
+.flow-design .workflow-orb {
+  color: #f0b400;
+  border-color: rgba(240, 180, 0, 0.35);
+  box-shadow:
+    inset 0 0 25px rgba(240, 180, 0, 0.12),
+    0 0 30px rgba(240, 180, 0, 0.22);
+}
+
+.flow-research .workflow-orb {
+  color: #00d8ff;
+  border-color: rgba(0, 216, 255, 0.35);
+  box-shadow:
+    inset 0 0 25px rgba(0, 216, 255, 0.12),
+    0 0 30px rgba(0, 216, 255, 0.22);
+}
+
+.flow-dev .workflow-orb {
+  color: #00ff88;
+}
+
+.flow-deploy .workflow-orb {
+  color: #a855f7;
+  border-color: rgba(168, 85, 247, 0.35);
+  box-shadow:
+    inset 0 0 25px rgba(168, 85, 247, 0.12),
+    0 0 30px rgba(168, 85, 247, 0.22);
+}
+
+.workflow-step h4 {
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  margin-bottom: 18px;
+  color: #00ff88;
+}
+
+.flow-design h4 {
+  color: #f0b400;
+}
+
+.flow-research h4 {
+  color: #00d8ff;
+}
+
+.flow-deploy h4 {
+  color: #a855f7;
+}
+
+.workflow-step h5 {
+  color: #edf6e7;
+  font-family: "Courier New", monospace;
+  font-size: 17px;
+  margin-bottom: 16px;
+}
+
+.workflow-step p {
+  color: rgba(160, 220, 175, 0.55);
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+}
+
+@media (max-width: 950px) {
+  .projects-header h2 {
+    flex-direction: column;
+  }
+
+  .projects-header h2 b {
+    font-size: 34px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .workflow-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .connector {
+    display: none;
+  }
+}
+@media (max-width: 650px) {
+  .projects {
+    padding: 70px 4% 90px;
+  }
+
+  .projects-header h2 {
+    gap: 12px;
+  }
+
+  .project-grid {
+    gap: 20px;
+  }
+
+  .project-card {
+    min-height: auto;
+    padding: 28px;
+  }
+
+  .project-card h3 {
+    font-size: 20px;
+  }
+
+  .project-top {
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .workflow-box {
+    padding: 40px 28px 32px;
+  }
+}
